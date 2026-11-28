@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVTO MARKET — O'zbekiston avtomobil bozori</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" data-i18n="logo">AVTO MARKET</a>
+      <nav class="nav" id="mainNav">
+        <a href="#home" class="nav-link active" data-i18n="nav_home">Bosh sahifa</a>
+        <a href="#cars" class="nav-link" data-i18n="nav_cars">Avtomobillar</a>
+        <a href="#about" class="nav-link" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Aloqa</a>
+      </nav>
+      <div class="header-right">
+        <a href="tel:+998778147444" class="phone-link">+998-77-814-74-44</a>
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="uz">UZ</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="burger" id="burgerBtn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <h1 class="hero-title" data-i18n="hero_title">O'zingizga mos avtomobilni tanlang!</h1>
+      <p class="hero-subtitle" data-i18n="hero_subtitle">O'zbekistonda ishlab chiqarilgan sifatli Chevrolet avtomobillari</p>
+      <a href="#cars" class="btn btn-primary btn-lg" data-i18n="hero_btn">Avtomobillarni ko'rish</a>
+    </div>
+  </section>
+
+  <!-- Cars Catalog -->
+  <section class="cars-section" id="cars">
+    <div class="container">
+      <h2 class="section-title" data-i18n="cars_title">Avtomobillar katalogi</h2>
+      
+      <div class="filters">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Qidirish..." data-i18n-placeholder="search_placeholder">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </div>
+        <div class="sort-controls">
+          <label data-i18n="sort_label">Saralash:</label>
+          <select id="sortSelect">
+            <option value="name-asc" data-i18n="sort_name">Nomi bo'yicha</option>
+            <option value="price-asc" data-i18n="sort_price_asc">Narx: arzon</option>
+            <option value="price-desc" data-i18n="sort_price_desc">Narx: qimmat</option>
+            <option value="year-desc" data-i18n="sort_year">Yil: yangi</option>
+            <option value="mileage-asc" data-i18n="sort_mileage">Masofa: kam</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="cars-grid" id="carsGrid"></div>
+      <div class="no-results hidden" id="noResults" data-i18n="no_results">Hech narsa topilmadi</div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <h2 class="section-title" data-i18n="about_title">Biz haqimizda</h2>
+      <div class="about-content">
+        <p data-i18n="about_text">AVTO MARKET — O'zbekiston avtomobil bozoridagi ishonchli platforma. Biz faqat O'zbekistonda ishlab chiqarilgan Chevrolet avtomobillarini taklif etamiz. Naqd, kredit va bank kartasi orqali xarid qilish imkoniyati mavjud. Har bir mijozga individual yondashuv va professional xizmat.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <h2 class="section-title" data-i18n="contact_title">Aloqa</h2>
+      <div class="contact-info">
+        <div class="contact-item">
+          <strong data-i18n="contact_phone">Telefon:</strong>
+          <a href="tel:+998778147444">+998-77-814-74-44</a>
+        </div>
+        <div class="contact-item">
+          <strong>Telegram:</strong>
+          <a href="https://t.me/avtomarket_uz" target="_blank" rel="noopener">@avtomarket_uz</a>
+        </div>
+        <div class="contact-item">
+          <strong>Instagram:</strong>
+          <a href="https://instagram.com/avtomarket.uz" target="_blank" rel="noopener">@avtomarket.uz</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo" data-i18n="logo">AVTO MARKET</div>
+        <p data-i18n="footer_desc">O'zbekiston avtomobil bozorining ishonchli platformasi</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="#contact" data-i18n="nav_contact">Aloqa</a>
+        <a href="tel:+998778147444">+998-77-814-74-44</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://t.me/avtomarket_uz" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://instagram.com/avtomarket.uz" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; 2026 AVTO MARKET. <span data-i18n="copyright">Barcha huquqlar himoyalangan.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Car Detail Modal -->
+  <div class="modal" id="carModal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content car-modal">
+      <button class="modal-close" id="closeCarModal">&times;</button>
+      <div class="car-detail" id="carDetail"></div>
+    </div>
+  </div>
+
+  <!-- Registration Modal -->
+  <div class="modal" id="regModal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="closeRegModal">&times;</button>
+      <h2 data-i18n="reg_title">Buyurtma berish</h2>
+      <form id="regForm">
+        <div class="form-group">
+          <label data-i18n="reg_first">Ismi</label>
+          <input type="text" name="firstName" required minlength="2">
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label data-i18n="reg_last">Familiyasi</label>
+          <input type="text" name="lastName" required minlength="2">
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label data-i18n="reg_middle">Otasining ismi</label>
+          <input type="text" name="middleName" required minlength="2">
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label data-i18n="reg_phone">Telefon raqami</label>
+          <input type="tel" name="phone" placeholder="+998XXXXXXXXX" required>
+          <span class="error-msg"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" data-i18n="reg_next">Keyingi</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Payment Modal -->
+  <div class="modal" id="payModal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="closePayModal">&times;</button>
+      <h2 data-i18n="pay_title">To'lov usulini tanlang</h2>
+      <div class="payment-options">
+        <div class="pay-card" data-type="cash">
+          <div class="pay-icon">💵</div>
+          <h3 data-i18n="pay_cash">Naqd pul</h3>
+          <p data-i18n="pay_cash_desc">To'liq narxni naqd to'lash</p>
+          <div class="pay-price" id="cashPrice"></div>
+        </div>
+        <div class="pay-card" data-type="credit">
+          <div class="pay-icon">📋</div>
+          <h3 data-i18n="pay_credit">Kredit asosida</h3>
+          <p data-i18n="pay_credit_desc">12 oyga bo'lib to'lash</p>
+          <div class="pay-calc" id="creditCalc"></div>
+          <p class="pay-note" data-i18n="pay_credit_note">* Namunaviy moliyalashtirish sharti</p>
+        </div>
+        <div class="pay-card" data-type="card">
+          <div class="pay-icon">💳</div>
+          <h3 data-i18n="pay_card">Bank kartasi</h3>
+          <p data-i18n="pay_card_desc">Payme / Click orqali xavfsiz to'lov</p>
+          <div class="pay-price" id="cardPrice"></div>
+        </div>
+      </div>
+      <button class="btn btn-primary btn-block" id="confirmOrderBtn" disabled data-i18n="pay_confirm">Buyurtmani tasdiqlash</button>
+    </div>
+  </div>
+
+  <!-- Success Modal -->
+  <div class="modal" id="successModal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content success-content">
+      <div class="success-icon">✓</div>
+      <h2 data-i18n="success_title">Tabriklaymiz! Buyurtmangiz muvaffaqiyatli qabul qilindi.</h2>
+      <p data-i18n="success_text">Tez orada operatorlarimiz siz bilan bog'lanishadi.</p>
+      <p class="order-id" id="successOrderId"></p>
+      <button class="btn btn-primary" id="backHomeBtn" data-i18n="success_btn">Bosh sahifaga qaytish</button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
